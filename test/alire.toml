@@ -1,0 +1,22 @@
+name = "mged_mcp_test"
+description = "Test suite for MGED MCP Server"
+version = "0.1.0-dev"
+licenses = "LGPL-2.1-or-later"
+authors = ["Gabriel Noble"]
+maintainers = ["Gabriel Noble <gtnoble@gmail.com>"]
+maintainers-logins = ["gtnoble"]
+
+[[depends-on]]
+aunit = "^25.0.0"
+mged_mcp = "*"
+
+[[pins]]
+mged_mcp = { path = ".." }
+mcp_ada = { path = "../../mcp_ada" }
+mged_socket = { path = "../../../mged_socket" }
+
+[build-switches]
+development.runtime_checks = "Everything"
+release.optimization = ["-O2"]
+validation.optimization = ["-O2"]
+validation.contracts = "Yes"

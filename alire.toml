@@ -1,0 +1,22 @@
+name = "mged_mcp"
+description = "MCP server for BRL-CAD mged geometry editor"
+version = "0.1.0-dev"
+
+authors = ["Garret Noble"]
+maintainers = ["Garret Noble <garretnoble@gmail.com>"]
+maintainers-logins = ["gtnoble"]
+licenses = "MIT OR Apache-2.0 WITH LLVM-exception"
+website = ""
+tags = []
+
+[[depends-on]]
+mcp_ada = "~0.1.0-dev"
+
+[[depends-on]]
+mged_socket = "~0.1.0-dev"
+
+[[pins]]
+mcp_ada = { path = "../mcp_ada" }
+
+[[pins]]
+mged_socket = { path = "../../mged_socket" }
